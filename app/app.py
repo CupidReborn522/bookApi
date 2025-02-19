@@ -3,6 +3,8 @@ from flask_sqlalchemy import SQLAlchemy
 from .routes.routes import routesBlueprint
 from .database.db import db
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 # app config
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///books.db"
